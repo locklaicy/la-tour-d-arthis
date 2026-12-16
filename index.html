@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Tour d'Arthis</title>
+  <script type="module" crossorigin src="./assets/main-CDNChbvs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-D6suF_jo.css">
+</head>
+
+<body>
+  <!-- Header  -->
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden w-15 h-15">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-menu preview-icon">
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="./index.html" class="btn btn-ghost text-xl">
+          <img src="./assets/titre-CvqRPA98.png" class="w-20">
+        </a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-4">
+        <label class="swap swap-rotate" id="btn">
+          <!-- this hidden checkbox controls the state -->
+          <input type="checkbox" class="theme-controller" value="cmyk" />
+
+          <!-- sun icon -->
+          <svg class="swap-off h-10 w-10 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M5.64,17l-.71.71a1,1,0,0,0,0,1.41,1,1,0,0,0,1.41,0l.71-.71A1,1,0,0,0,5.64,17ZM5,12a1,1,0,0,0-1-1H3a1,1,0,0,0,0,2H4A1,1,0,0,0,5,12Zm7-7a1,1,0,0,0,1-1V3a1,1,0,0,0-2,0V4A1,1,0,0,0,12,5ZM5.64,7.05a1,1,0,0,0,.7.29,1,1,0,0,0,.71-.29,1,1,0,0,0,0-1.41l-.71-.71A1,1,0,0,0,4.93,6.34Zm12,.29a1,1,0,0,0,.7-.29l.71-.71a1,1,0,1,0-1.41-1.41L17,5.64a1,1,0,0,0,0,1.41A1,1,0,0,0,17.66,7.34ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2Zm-9,8a1,1,0,0,0-1,1v1a1,1,0,0,0,2,0V20A1,1,0,0,0,12,19ZM18.36,17A1,1,0,0,0,17,18.36l.71.71a1,1,0,0,0,1.41,0,1,1,0,0,0,0-1.41ZM12,6.5A5.5,5.5,0,1,0,17.5,12,5.51,5.51,0,0,0,12,6.5Zm0,9A3.5,3.5,0,1,1,15.5,12,3.5,3.5,0,0,1,12,15.5Z" />
+          </svg>
+
+          <!-- moon icon -->
+          <svg class="swap-on h-10 w-10 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
+          </svg>
+        </label>
+        <audio id="musique" loop>
+  <source src="./assets/bg-music-yxIM-TDp.webm" type="audio/webm">
+</audio>
+        <label class="swap" id="btn">
+          <!-- this hidden checkbox controls the state -->
+          <input type="checkbox" id="music-controller"/>
+
+          <!-- volume on icon -->
+          <svg class="swap-on fill-current" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-2 preview-icon">
+            <path
+              d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
+            <path d="M16 9a5 5 0 0 1 0 6" />
+            <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+          </svg>
+          </svg>
+
+          <!-- volume off icon -->
+          <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-volume-off preview-icon">
+            <path d="M16 9a5 5 0 0 1 .95 2.293" />
+            <path d="M19.364 5.636a9 9 0 0 1 1.889 9.96" />
+            <path d="m2 2 20 20" />
+            <path
+              d="m7 7-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11" />
+            <path d="M9.828 4.172A.686.686 0 0 1 11 4.657v.686" />
+          </svg>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main  -->
+  <main>
+    <!-- Hero -->
+    <div class="hero min-h-screen">
+      <video class="absolute inset-0 w-full h-full top-18 object-cover" src="./assets/background-BX6QAw_o.webm" autoplay loop muted></video>
+      <div class="hero-overlay"></div>
+      <div class="hero-content text-neutral-content text-center flex flex-col">
+        <div class="max-w-xl">
+          <h1 id="hero-title" class="mb-5 text-6xl font-bold">La Tour d'Arthis</h1>
+          <p class="mb-5">
+            Parcourez les trois niveaux pour retrouver les objets magiques d'Arthis et l'aider à se libérer de sa tour.
+          </p>
+          <a href="https://locklaicy.itch.io/la-tour-d-arthis" id="decourvir" class="btn btn-primary text-xl">Découvrir
+            le jeu</a>
+        </div>
+        <section class="flex flex-col justify-center items-center gap-4 m-10">
+          <div>
+            <svg width="87" height="356" viewBox="0 0 174 712" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <mask id="stroke0_30_4" maskUnits="userSpaceOnUse" x="0" y="0" width="174" height="712" fill="black">
+                <rect fill="white" width="174" height="712" />
+                <path
+                  d="M86.5 6C77.44 6 74.72 8.78 70.9 11.12C76.73 14.36 80 18.85 80.06 25.84C80.13 34.74 79.1 44.14 78.15 50.09C80.45 51.69 81.36 54.49 77.59 55.37C77.56 57.33 77.83 59.26 76.53 61.37C78.59 63.33 79.77 64.71 79.81 65.31C76.4 75.71 77.52 87.45 76.96 97.28C76.46 106.16 74.82 114.98 74.81 123.87C74.8 127.1 75.09 130.3 75.46 133.5C50.9 133.75 24.5 152.21 6 137.71V157.91L13 151.21L76.87 145.06C76.87 145.06 73.96 153.97 72.15 157.91L75.43 642.31C75.61 669.01 81.7 680.51 86.56 693.71C91.42 680.51 97.47 669.01 97.65 642.31L100.93 157.91C99.12 153.96 96.21 145.03 96.21 145.03L161 151.21L167.09 157.91V137.71C154 155.531 122.2 133.75 97.62 133.5C98 130.3 98.28 127.09 98.28 123.87C98.26 114.98 96.3 106.18 96.12 97.28C95.88 85.62 95.63 75.7 93.28 65.31C93.24 65.3 93.22 65.29 93.18 65.28C93.26 64.66 94.44 63.3 96.46 61.37C95.16 59.26 95.43 57.33 95.4 55.37C91.63 54.49 92.54 51.69 94.84 50.09C93.89 44.14 92.86 34.74 92.93 25.84C92.99 18.85 96.26 14.36 102.09 11.12C98.27 8.78 95.55 6 86.5 6Z" />
+              </mask>
+              <path id="epee"
+                d="M86.5 6C77.44 6 74.72 8.78 70.9 11.12C76.73 14.36 80 18.85 80.06 25.84C80.13 34.74 79.1 44.14 78.15 50.09C80.45 51.69 81.36 54.49 77.59 55.37C77.56 57.33 77.83 59.26 76.53 61.37C78.59 63.33 79.77 64.71 79.81 65.31C76.4 75.71 77.52 87.45 76.96 97.28C76.46 106.16 74.82 114.98 74.81 123.87C74.8 127.1 75.09 130.3 75.46 133.5C50.9 133.75 24.5 152.21 6 137.71V157.91L13 151.21L76.87 145.06C76.87 145.06 73.96 153.97 72.15 157.91L75.43 642.31C75.61 669.01 81.7 680.51 86.56 693.71C91.42 680.51 97.47 669.01 97.65 642.31L100.93 157.91C99.12 153.96 96.21 145.03 96.21 145.03L161 151.21L167.09 157.91V137.71C154 155.531 122.2 133.75 97.62 133.5C98 130.3 98.28 127.09 98.28 123.87C98.26 114.98 96.3 106.18 96.12 97.28C95.88 85.62 95.63 75.7 93.28 65.31C93.24 65.3 93.22 65.29 93.18 65.28C93.26 64.66 94.44 63.3 96.46 61.37C95.16 59.26 95.43 57.33 95.4 55.37C91.63 54.49 92.54 51.69 94.84 50.09C93.89 44.14 92.86 34.74 92.93 25.84C92.99 18.85 96.26 14.36 102.09 11.12C98.27 8.78 95.55 6 86.5 6Z"
+                stroke-width="12" stroke="#D6D7DB" mask="url(#stroke0_30_4)" />
+            </svg>
+          </div>
+          <div class="stats bg-base-100 border-base-300 border">
+            <div class="stat">
+              <div class="stat-title">Date de sortie</div>
+              <div class="stat-value">10 décembre 2026</div>
+            </div>
+
+            <div class="stat">
+              <div class="stat-title">Plateforme de sortie</div>
+              <div class="stat-value">Itch.io</div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer  -->
+
+  <footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+    <nav>
+      <div class="grid grid-flow-col gap-4">
+        <a href="https://x.com/locklaicy">
+          <svg aria-label="Twitter" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            class="fill-current">
+            <path
+              d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+            </path>
+          </svg>
+        </a>
+        <a href="https://instagram.com/locklaicy">
+          <svg aria-label="Instagram" fill="#ffffff" version="1.1" xmlns="http://www.w3.org/2000/svg" width="24"
+            height="24" viewBox="0 0 169.063 169.063" class="fill-current">
+            <path d="M122.406,0H46.654C20.929,0,0,20.93,0,46.655v75.752c0,25.726,20.929,46.655,46.654,46.655h75.752
+		c25.727,0,46.656-20.93,46.656-46.655V46.655C169.063,20.93,148.133,0,122.406,0z M154.063,122.407
+		c0,17.455-14.201,31.655-31.656,31.655H46.654C29.2,154.063,15,139.862,15,122.407V46.655C15,29.201,29.2,15,46.654,15h75.752
+		c17.455,0,31.656,14.201,31.656,31.655V122.407z" />
+            <path d="M84.531,40.97c-24.021,0-43.563,19.542-43.563,43.563c0,24.02,19.542,43.561,43.563,43.561s43.563-19.541,43.563-43.561
+		C128.094,60.512,108.552,40.97,84.531,40.97z M84.531,113.093c-15.749,0-28.563-12.812-28.563-28.561
+		c0-15.75,12.813-28.563,28.563-28.563s28.563,12.813,28.563,28.563C113.094,100.281,100.28,113.093,84.531,113.093z" />
+            <path d="M129.921,28.251c-2.89,0-5.729,1.17-7.77,3.22c-2.051,2.04-3.23,4.88-3.23,7.78c0,2.891,1.18,5.73,3.23,7.78
+		c2.04,2.04,4.88,3.22,7.77,3.22c2.9,0,5.73-1.18,7.78-3.22c2.05-2.05,3.22-4.89,3.22-7.78c0-2.9-1.17-5.74-3.22-7.78
+		C135.661,29.421,132.821,28.251,129.921,28.251z" />
+          </svg>
+        </a>
+      </div>
+    </nav>
+    <aside>
+      <p>Projet étudiant réalisé par Théana L.</p>
+      <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+      <p>Non affilié aux titulaires des droits.</p>
+    </aside>
+  </footer>
+</body>
+
+</html>
